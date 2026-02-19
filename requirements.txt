@@ -1,4 +1,5 @@
-
+gunicorn
+whitenoise
 django
 djangorestframework
 django-cors-headers
