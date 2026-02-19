@@ -1,0 +1,8 @@
+{
+  "name": "EyeVision - Astronomy E-Commerce",
+  "description": "A premium optics and astronomy e-commerce platform featuring a precision-focused storefront and data-driven admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
